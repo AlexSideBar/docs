@@ -163,5 +163,51 @@
     "thumbsRating": true,
     "suggestEdit": true,
     "raiseIssue": true
-  }
+  },
+  "redirects": [
+    {
+      "source": "/get-started/adding-voyage-ai-api-key",
+      "destination": "/keys/adding-voyage-ai-api-key"
+    },
+    {
+      "source": "/get-started/adding-openai-api-key",
+      "destination": "/keys/adding-openai-api-key"
+    },
+    {
+      "source": "/get-started/adding-fireworks-ai-api-key",
+      "destination": "/keys/adding-fireworks-ai-api-key"
+    },
+    {
+      "source": "/get-started/adding-gemini-api-key",
+      "destination": "/keys/adding-gemini-api-key"
+    },
+    {
+      "source": "/get-started/adding-openrouter-api-key",
+      "destination": "/keys/adding-openrouter-api-key"
+    },
+    {
+      "source": "/get-started/adding-claude-anthropic-ai-api-key",
+      "destination": "/keys/adding-claude-anthropic-api-key"
+    },
+    {
+      "source": "/get-started/adding-openai-ai-api-key",
+      "destination": "/keys/adding-openai-api-key"
+    },
+    {
+      "source": "/chat/interface",
+      "destination": "/chat/overview"
+    },
+    {
+      "source": "/commands",
+      "destination": "/chat/context/commands"
+    },
+    {
+      "source": "/best-practices",
+      "destination": "/chat/best-practices"
+    },
+    {
+      "source": "/image-to-code",
+      "destination": "/chat/input-modes/image-to-code"
+    }
+  ]
 }
